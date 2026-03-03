@@ -1,0 +1,9 @@
+ {
+     "name": "Sidharth",
+     "job": "SDET",
+     "skills":["java","Selenium"],
+     "address": {
+       "street": "123 New York",
+       "city": "seatle"
+     }
+   }

@@ -1,0 +1,17 @@
+{
+    "base_url" :"https://www-pi.aarp.org/",
+     "user": {
+    "name": "Sidharth",
+    "role": "SDET"
+  },
+  "ids": [101, 102, 103],
+  "loginData": [
+    { "username": "standard_user", "password": "secret_sauce" },
+    { "username": "locked_out_user", "password": "secret_sauce" },
+    { "username": "invalid_user", "password": "wrong_pass" }
+  ]
+
+
+
+
+}
